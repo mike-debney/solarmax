@@ -24,12 +24,7 @@ DEFAULT_TEMPERATURE_COEFFICIENT = -0.4  # %/°C (typical for crystalline silicon
 DEFAULT_INVERTER_EFFICIENCY = 96
 DEFAULT_INVERTER_CAPACITY = 5000
 
-# Standard test conditions (STC)
-STC_IRRADIANCE = 1000  # W/m²
-STC_TEMPERATURE = 25  # °C
-
-# Temperature model constants
-DEFAULT_NOCT = 45  # °C - Nominal Operating Cell Temperature (typical for most panels)
-WIND_SPEED_DEFAULT = 1.0  # m/s - Default wind speed when not provided
+# Model constants (STC, temperature rise, sensor calibration) live in model.py
+# and calibration.py.
 # Update interval
 UPDATE_INTERVAL = 60  # seconds

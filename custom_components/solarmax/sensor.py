@@ -96,6 +96,7 @@ class SolarMaxTotalSensor(CoordinatorEntity[SolarMaxCoordinator], SensorEntity):
             "solar_radiation_entity": self.coordinator.solar_radiation_entity,
             "array_count": len(arrays),
             "total_array_capacity": total_capacity,
+            **((self.coordinator.data or {}).get("_diagnostics") or {}),
         }
 
 
